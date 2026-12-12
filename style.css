@@ -1,7 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:light;--ink:#202a43;--muted:#8390a8;--line:#e7eaf2;--purple:#6077d5;--purple-dark:#3f55ad;--paper:#f2f4fb;--mint:#e4f2ec}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:48px 18px;background:radial-gradient(circle at 12% 8%,#e0e8ff 0,transparent 28%),radial-gradient(circle at 90% 82%,#e1f1ed 0,transparent 27%),var(--paper);color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.75}
+body{margin:0;min-height:100vh;padding:48px 18px;background:radial-gradient(circle at 12% 8%,#e0e8ff 0,transparent 28%),radial-gradient(circle at 90% 82%,#e1f1ed 0,transparent 27%),var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
 .app{width:min(100%,690px);margin:0 auto;padding:38px 40px 23px;border:1px solid #ffffff;border-radius:26px;background:#ffffffed;box-shadow:0 28px 80px #26375a13}
 .app-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
 .eyebrow{font:800 9px Arial,sans-serif;letter-spacing:1.8px;color:#8b98b1;margin:0 0 7px}
