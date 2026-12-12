@@ -15,7 +15,7 @@ h1 span{color:var(--purple)}
 .add-form input{flex:1;min-width:0;height:52px;padding:0 16px;border:1px solid #e1e6f0;border-radius:12px;background:#fbfcff;color:var(--ink);font:inherit;font-size:12px;outline:none}
 .add-form input::placeholder{color:#a5aec0}
 .add-form input:focus{border-color:#879be9;box-shadow:0 0 0 4px #7189e51a}
-.add-form button{min-width:112px;border:0;border-radius:12px;background:linear-gradient(135deg,#7187e5,#5069c8);color:#fff;font:700 12px inherit;font-family:inherit;font-weight:800;cursor:pointer;box-shadow:0 9px 20px #6178d32c}
+.add-form button{min-width:112px;border:0;border-radius:12px;background:linear-gradient(135deg,#7187e5,#5069c8);color:#fff;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;box-shadow:0 9px 20px #6178d32c}
 .add-form button span{font-size:18px;vertical-align:-2px;margin-right:5px}
 .progress-card{padding:20px 21px 16px;border:1px solid #e9edf5;border-radius:15px;background:linear-gradient(120deg,#f9faff,#f6f8fc)}
 .progress-heading{display:flex;justify-content:space-between;align-items:center}
